@@ -15,6 +15,9 @@ const TYPES_TO_ADD = [
   'message',
   'messageService',
   'messageEmpty',
+
+  'messages.chatFull',
+  'users.userFull',
 ]
 const schemaPath = path.resolve('generator/schemas')
 const tlPath = path.resolve('src/tl')
